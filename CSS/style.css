@@ -1,0 +1,48 @@
+:root {
+  --primary-color: #084786;
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  --button-bg-color: #ddd;
+}
+body.dark-mode {
+  --primary-color: #ffffff;
+  --bg-color: #084786;
+  --text-color: #f5f5f5;
+  --bg-dark: #1a1a1a;
+  --text-dark: #f5f5f5;
+}
+body {
+  background-color: #fdf1e6;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.dark-mode {
+  background-color: #1e1e2f;
+  color: white;
+}
+.dark-mode .text-muted {
+  color: white !important;
+}
+.dark-mode .mode-toggle i {
+  color: white !important;
+}
+
+.highlight-title {
+  text-shadow: 1px 1px #f3a43b;
+}
+.form-control:valid {
+  border-color: #198754;
+}
+.form-control:invalid {
+  border-color: #000;
+}
+.table td,
+.table th {
+  vertical-align: middle;
+  text-align: center;
+}
+.mode-toggle {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  cursor: pointer;
+}

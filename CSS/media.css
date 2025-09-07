@@ -1,0 +1,13 @@
+@media (max-width: 768px) {
+  #searchInput,
+  #clearAllBtn,
+  #bookmarkTableBody .btn {
+    margin-bottom: 10px;
+  }
+}
+
+@media (max-width: 992px) {
+  #bookmarkTableBody .btn {
+    margin-bottom: 10px;
+  }
+}

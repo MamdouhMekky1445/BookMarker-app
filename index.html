@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Route Quote Generator</title>
+
+    <link
+      rel="icon"
+      type="image/png"
+      href="./images/electric-generator.png"
+    />
+
+    <!-- (1) Bootstrap Files -->
+    <link
+      rel="stylesheet"
+      href="CSS/bootstrap.min.css"
+    />
+
+    <!-- (2) Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <!-- (3) CSS Styles -->
+    <link
+      rel="stylesheet"
+      href="CSS/style.css"
+    />
+
+    <!-- (4) Media Styles -->
+    <link
+      rel="stylesheet"
+      href="CSS/media.css"
+    />
+
+    <!-- (5) Media Styles -->
+    <link
+      rel="stylesheet"
+      href="CSS/mlight-dark.css"
+    />
+    <!-- (6) Google Fonts -->
+
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=Pacifico&family=Righteous&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container py-4">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <h1 class="display-5 fw-bold highlight-title m-0">📚 Bookmarker</h1>
+        <button
+          id="themeToggle"
+          class="btn btn-outline-dark"
+        >
+          <span id="themeIcon"></span>
+        </button>
+      </div>
+
+      <p class="text-center fs-5 text-muted">
+        🔖 Bookmark your favorite sites 🔖
+      </p>
+
+      <!-- Form Section -->
+      <form
+        id="bookmarkForm"
+        class="mb-4"
+      >
+        <div class="mb-3">
+          <label
+            for="siteName"
+            class="form-label"
+            >📛 Site Name</label
+          >
+          <input
+            type="text"
+            class="form-control"
+            id="siteName"
+            placeholder="e.g., GitHub"
+            required
+          />
+        </div>
+        <div class="row g-3 mb-3">
+          <div class="col-md-6">
+            <label
+              for="siteURL"
+              class="form-label"
+              >🔗 Site URL</label
+            >
+            <input
+              type="text"
+              class="form-control"
+              id="siteURL"
+              placeholder="https://example.com"
+              required
+            />
+          </div>
+
+          <div class="col-md-6">
+            <label
+              for="siteCategory"
+              class="form-label"
+              >🏷️ Category</label
+            >
+            <select
+              class="form-select"
+              id="siteCategory"
+            >
+              <option value="General">General</option>
+              <option value="Work">Work</option>
+              <option value="Personal">Personal</option>
+              <option value="Personal">Study</option>
+              <option value="Personal">Gaming</option>
+            </select>
+          </div>
+          <div class="form-text">
+            <a
+              href="#"
+              id="toggleUrlExamples"
+              class="text-decoration-underline"
+              style="cursor: pointer; color: rgb(159, 155, 155);"
+            >
+              ⚠️ Show examples of invalid URLs
+            </a>
+          </div>
+
+          <ul
+            id="urlExamples"
+            class="mt-2 text-danger small ms-4"
+            style="display: none"
+          >
+            <li>google</li>
+            <li>http:/example.com</li>
+            <li>://example.com</li>
+            <li>example</li>
+            <li>http://</li>
+            <li>ftp://example.com</li>
+            <li>http://.</li>
+            <li>https://?query</li>
+            <li>http://example..com</li>
+            <li>http://exa mple.com</li>
+          </ul>
+        </div>
+        <div class="mb-4">
+          <button
+            type="submit"
+            class="btn btn-primary w-100"
+          >
+            Submit
+          </button>
+        </div>
+      </form>
+
+      <!-- Search and Clear All -->
+      <div class="row mb-3">
+        <div class="col-md-10">
+          <input
+            type="text"
+            class="form-control"
+            id="searchInput"
+            placeholder="🔍 Search bookmarks..."
+          />
+        </div>
+        <div class="col-md-2">
+          <button
+            type="button"
+            class="btn btn-danger w-100"
+            id="clearAllBtn"
+          >
+            Clear All
+          </button>
+        </div>
+      </div>
+
+      <!-- Bookmark Table -->
+      <div class="table-responsive">
+        <table class="table table-bordered table-striped">
+          <thead class="table-dark">
+            <tr>
+              <th>Index</th>
+              <th>Website Name</th>
+              <th>Added On</th>
+              <th>Updated On</th>
+              <th>Category</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="bookmarkTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!--(1) Bootstrap Files-->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!--(2) Font Awesome-->
+    <script src="js/all.min.js"></script>
+    <!--(3)SweetAlert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <!--(4) Js File-->
+    <script src="./JS/app.js"></script>
+  </body>
+</html>
